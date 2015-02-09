@@ -1,5 +1,4 @@
-In this page you will find the necessary information to install an InteractiveSpaces configuration manually. Remember that I will use the network configuration that I've described above.
-
+In this page you will find the necessary information to install an InteractiveSpaces (IS) configuration manually. 
 
 ## PRE-INSTALLATION
 A basic IS install don't need to much packages. To install java packages you must check this:
@@ -12,10 +11,13 @@ You can find the new software releases in their official page:
 
 [InteractiveSpaces](http://www.interactive-spaces.org)
 
-Or you could find it on "Download" section on their google code page:
+Also on "Download" section on their google code page:
 
 [GoogleCode - InteractiveSpaces](https://code.google.com/p/interactive-spaces/)
 
+And here in this github you can find the last stable repository that we are using to deploy the project. There you can make your own IS distribution. Feel free to modify the changes but take care to don't break nothing ;)
+
+ [InteractiveSpaces GitHub](https://github.com/FaedDroneLogistics/FAED-Project/tree/master/InteractiveSpaces)
 Unzip the file and you will find 3 jar files and a pdf.
 
 To execute .jar files do this:
@@ -58,3 +60,8 @@ In order to install the workbench you must only indicates the path to your contr
 ## USE
 
 With a master and a pair of controller you will be able to start playing with IS. On docs `folder` you will find the manual about IS. 
+
+Once the master and controller will be installed, you should upload the Liquid Galaxy activities. 
+
+
+In the next page will show how to do it.
